@@ -50,11 +50,11 @@ Please run following command locally for an interactive demo:
 ```
 python scripts/local_infer.py
 ```
-where the default sampling and scoring models are both gpt-neo-2.7B.
+where the default sampling and scoring models are falcon-7b and falcon-7b-instruct.
 
-We could use gpt-j-6B as the sampling model to obtain more accurate detections:
+Other pairs are selected with both options, and must be one of the pairs calibrated in `scripts/local_infer.py` (gpt-j-6B/gpt-neo-2.7B, gpt-neo-2.7B/gpt-neo-2.7B, falcon-7b/falcon-7b-instruct, llama3-8b/llama3-8b-instruct), e.g.:
 ```
-python scripts/local_infer.py  --sampling_model_name gpt-j-6B
+python scripts/local_infer.py  --sampling_model_name gpt-j-6B --scoring_model_name gpt-neo-2.7B
 ```
 
 
